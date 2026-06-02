@@ -1,4 +1,4 @@
-# Task 2: Animal Multimodal Classifier
+# Animal Multimodal Classifier
 
 ## Overview
 
@@ -15,7 +15,7 @@ This project implements a multimodal animal classifier that combines:
 
 ## Project Structure
 ```bash
-task2_animal-multimodal_classifier/
+animal-multimodal-classifier/
 │
 ├── data/
 │   └── ner_dataset.json        # synthetic dataset used for NER fine-tuning
@@ -132,8 +132,8 @@ trained_models/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/Pasha0923/winstars-test-task.git
-cd task2_animal-multimodal_classifier
+git clone https://github.com/Pasha0923/Animal-Multimodal-Classifier.git
+cd Animal-Multimodal-Classifier
 ```
 2. Install dependencies using Poetry:
 ```bash
